@@ -18,6 +18,7 @@
 
 ## Header
 ![Image do header em marcação HTML](https://i.imgur.com/Rns1eh1.png)
+
 É um container com informações inciais do documento além de um set de links para navegação interna do site.
 
  - `<div class="container">` Essa é uma divisão genérica que eu usei para organizar melhor cada parte do site. Facilita também quando estiver fazendo a stylesheet no css.
@@ -29,6 +30,7 @@ Esse `label for="hamburger"` foi um checkbox que eu criei para poder criar o men
 ## Showcase
 
 ![Imagem o showcase em marcação HTML](https://i.imgur.com/Z8qvBTG.png)
+
 É o container com a imagem, um texto impactante e um botão.
 
  - `<section id="showcase">` Aqui crio o container showcase, que é um id por ser algo mais específico. Faço essa separação para me ajudar na estilização do `style.css`.
@@ -40,6 +42,7 @@ Esse `label for="hamburger"` foi um checkbox que eu criei para poder criar o men
 
 ## Newsletter
 ![Imagem do newsletter em marcação HTML](https://i.imgur.com/t8ulV6e.png)
+
 É o container com a área onde o usuário poderá entrar um input de texto do tipo email, o qual, futuramente armazenaremos em algum tipo de banco de dados, com PHP ou Node.js.
 
  - `<section id="">` Aqui crio o container newsletter, que é um id por ser algo mais específico. Faço essa separação para me ajudar na estilização no `style.css`.
@@ -52,6 +55,7 @@ Esse `label for="hamburger"` foi um checkbox que eu criei para poder criar o men
 ## Infos
 
 ![Imagem das infos em marcação HTML](https://i.imgur.com/3kO2ky0.png)
+
 É um container com imagens (no caso 3) com um pequeno texto que podem mostrar algumas informações sobre o produto/serviço de nosso cliente.
 
  - `<section  id="infos">` Aqui crio o container Infos, que é um id por ser algo mais específico. Faço essa separação para me ajudar na estilização no `style.css`.
@@ -62,6 +66,7 @@ Esse `label for="hamburger"` foi um checkbox que eu criei para poder criar o men
 ##  Planos
 
 ![Imagem dos planos em marcação HTML](https://i.imgur.com/RXGx6qN.png)
+
 É um container com os planos em formato de tabelas. Aqui colocamos o preço e a explicação de cada plano do serviço oferecido por nosso cliente.
 
  -  `<section  id="planos">` Aqui crio o container planos, que é um id por ser algo mais específico. Faço essa separação para me ajudar na estilização no `style.css`.
@@ -74,6 +79,7 @@ Esse `label for="hamburger"` foi um checkbox que eu criei para poder criar o men
 ## Feeds
  ***obs: essa parte ainda está sendo feita.***
 ![Imagem dos feeds em marcação HTML](https://i.imgur.com/KwVieHg.png)
+
 É um container que mostrará o feed das redes sociais de nosso cliente.
 
  -  `<section  id="feeds` Aqui crio o container feeds, é um id por ser algo mais específico. Faço essa separação para me ajudar na estilização no `style.css`.
@@ -85,6 +91,7 @@ Esse `label for="hamburger"` foi um checkbox que eu criei para poder criar o men
 ## Footer
 
 ![Imagem do footer em marcação HTML](https://i.imgur.com/R4RTkSG.png)
+
 No footer colocamos geralmente informações legais do site, tipo a empresa que e seu copyright, pode-se colocar outras coisas, tais como links para redes sociais ou um formulário de contato.
 
  - `<footer>` Tag que representa o começo do footer.
