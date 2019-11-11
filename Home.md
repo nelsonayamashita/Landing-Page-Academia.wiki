@@ -3,6 +3,7 @@
 
 ## Head
 ![imagem do header em marcação HTML](https://i.imgur.com/UiNw3Y8.png )
+
 É um container que colocamos as informações iniciais do site.
 
  - `<meta charset = "utf-8>"` O charset mostra para a página que tipo de encoding usaremos no arquivo html. No caso, usaremos o Unicode, que possue a notação "utf-8".
