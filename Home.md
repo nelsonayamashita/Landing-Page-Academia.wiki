@@ -5,7 +5,7 @@
 ![imagem do header em marcação HTML](https://i.imgur.com/UiNw3Y8.png )
 É um container que colocamos as informações iniciais do site.
 
- - `<meta charset = "utf-8>"` O charset mostra para a página que tipo de encoding usaremos no arquivo html. No caso, usaremos o Unicode, que é possue a notação "utf-8".
+ - `<meta charset = "utf-8>"` O charset mostra para a página que tipo de encoding usaremos no arquivo html. No caso, usaremos o Unicode, que possue a notação "utf-8".
  - `<meta  name="viewport"  content="width=device-width">` O viewport nos ajuda na responsividade do site. com o `width=device-width` estamos dizendo que a largura da página irá seguir a largura da tela do aparelho.
  - `<meta  name="description"  content="">` Aqui colocamos a descrição do site. É útil pois é o que vai aparecer quando o site for procurado em alguma search engine. Fazendo um SEO.
  - `<meta  name="author"  content="">` Aqui colocamos o autor.
